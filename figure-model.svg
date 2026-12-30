@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 284" font-size="17" font-family="monospace" fill="white"><title>Continuous collision test</title><rect width="600" height="284" fill="#142927"/><path d="M110 170H320V-0" stroke="#435e58" stroke-width="3" fill="none" stroke-dasharray="7 5"/>
+<circle cx="215" cy="170" r="84" fill="#51dcb3" opacity=".65"/><circle cx="320" cy="65" r="84" fill="#fa9262" opacity=".72"/>
+<path d="M215 170L320 65" stroke="white" stroke-width="3"/>
+<circle cx="215" cy="170" r="5" fill="#fff"/><circle cx="320" cy="65" r="5" fill="#fff"/>
+<text x="24" y="150">A →</text><text x="428" y="62">B ↑</text><text x="355" y="176">d = 0.707 m</text><text x="355" y="206">Ø = 0.800 m</text><text x="355" y="236">gap −93 mm</text></svg>
