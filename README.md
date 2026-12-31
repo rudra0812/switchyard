@@ -6,6 +6,26 @@ How much of a warehouse fleet can keep moving when several robots stall? Local h
 
 [Measurements](measurements.csv) · [Experimental protocol](#experimental-protocol)
 
+## Start with a stalled robot
+
+Open the [replay](https://rudra0812.github.io/switchyard/), keep the same robot and stall duration, then switch the response. Watch which robots wait and compare **added robot-ticks** across policies. A ten-tick wait for three robots adds thirty robot-ticks.
+
+| Question | Evidence | Limit |
+| --- | --- | --- |
+| How expensive was the route plan? | The 100-job row in [measurements.csv](measurements.csv) records 2,501 ticks against a 2,253-tick lower bound. | The ratio of 1.110 does not establish optimality. |
+| What happens during disruptions? | Compare waiting time in the multi-stall study below. | The result applies to the simulated scenarios. |
+| Will physical robots clear each other? | Inspect the continuous clearance experiment in sections 04–05. | A grid check alone cannot settle this. |
+
+### Run the interactive study locally
+
+```bash
+git clone https://github.com/rudra0812/switchyard.git
+cd switchyard
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Open [localhost](http://127.0.0.1:8000/). [index.html](index.html) presents the study, [demo.js](demo.js) drives the interaction and the CSV contains planning measurements. Replaying the page does not rerun the full benchmark.
+
 ## 01 / Planning a shared floor
 
 The experiment used the first 1 through 100 jobs from Moving AI’s random-32-32-20-random-1 scenario. Each run starts from scratch. A robot can wait or move one cell along either axis. Two robots cannot occupy the same cell or swap an edge in one tick. Arriving robots keep their parking space.
